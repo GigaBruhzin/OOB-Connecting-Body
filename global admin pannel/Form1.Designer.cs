@@ -28,23 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            brh1 = new PictureBox();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ADMIN));
             brh2 = new PictureBox();
             brh3 = new PictureBox();
             lblGlbAdmin = new Label();
-            ((System.ComponentModel.ISupportInitialize)brh1).BeginInit();
+            brh1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)brh2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)brh3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)brh1).BeginInit();
             SuspendLayout();
-            // 
-            // brh1
-            // 
-            brh1.Location = new Point(97, 118);
-            brh1.Name = "brh1";
-            brh1.Size = new Size(100, 117);
-            brh1.TabIndex = 0;
-            brh1.TabStop = false;
-            brh1.Click += brh1_Click;
             // 
             // brh2
             // 
@@ -75,32 +67,41 @@
             lblGlbAdmin.TabIndex = 3;
             lblGlbAdmin.Text = "Global Admin Pannel";
             // 
+            // brh1
+            // 
+            brh1.Image = (Image)resources.GetObject("brh1.Image");
+            brh1.Location = new Point(100, 118);
+            brh1.Name = "brh1";
+            brh1.Size = new Size(100, 120);
+            brh1.TabIndex = 8;
+            brh1.TabStop = false;
+            brh1.Click += brh1_Click_1;
+            // 
             // ADMIN
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(254, 242, 177);
             ClientSize = new Size(679, 360);
+            Controls.Add(brh1);
             Controls.Add(lblGlbAdmin);
             Controls.Add(brh3);
             Controls.Add(brh2);
-            Controls.Add(brh1);
             MaximizeBox = false;
             Name = "ADMIN";
             ShowIcon = false;
             Text = "ADMIN";
-            ((System.ComponentModel.ISupportInitialize)brh1).EndInit();
             ((System.ComponentModel.ISupportInitialize)brh2).EndInit();
             ((System.ComponentModel.ISupportInitialize)brh3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)brh1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
-
-        private PictureBox brh1;
         private PictureBox brh2;
         private PictureBox brh3;
         private Label lblGlbAdmin;
+        private PictureBox brh1;
     }
 }
