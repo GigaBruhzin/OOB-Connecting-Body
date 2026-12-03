@@ -1,10 +1,10 @@
 <Solution>
   <Folder Name="/BranchAlexCity/" />
   <Folder Name="/BranchMBLBay/">
-    <Project Path="../../../Downloads/Olive-Branch-Bakes-OOP-Project-master/Olive-Branch-Bakes-OOP-Project-master/Phase2/Phase2.csproj" />
+    <Project Path="Branches/MBLBay/Phase2/Phase2.csproj" />
   </Folder>
   <Folder Name="/BranchRnbwCity/">
-    <Project Path="../../../Downloads/obb-ordering-yamashitafuji-diego-master (1)/obb-ordering-yamashitafuji-diego-master/OliveBranchBakes/OliveBranchBakes.csproj" />
+    <Project Path="Branches/RnbwCity/OliveBranchBakes/OliveBranchBakes.csproj" />
   </Folder>
   <Project Path="global admin pannel/global admin pannel.csproj" />
 </Solution>

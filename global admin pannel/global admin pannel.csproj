@@ -11,8 +11,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\..\Downloads\obb-ordering-yamashitafuji-diego-master (1)\obb-ordering-yamashitafuji-diego-master\OliveBranchBakes\OliveBranchBakes.csproj" />
-    <ProjectReference Include="..\..\..\..\Downloads\Olive-Branch-Bakes-OOP-Project-master\Olive-Branch-Bakes-OOP-Project-master\Phase2\Phase2.csproj" />
+    <ProjectReference Include="..\Branches\RnbwCity\OliveBranchBakes\OliveBranchBakes.csproj" />
+    <ProjectReference Include="..\Branches\MBLBay\Phase2\Phase2.csproj" />
   </ItemGroup>
 
 </Project>
