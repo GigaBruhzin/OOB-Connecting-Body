@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/BranchAlexCity/" />
+  <Folder Name="/BranchMBLBay/" />
+  <Folder Name="/BranchRnbwCity/">
+    <Project Path="../../../Downloads/obb-ordering-yamashitafuji-diego-master (1)/obb-ordering-yamashitafuji-diego-master/OliveBranchBakes/OliveBranchBakes.csproj" />
+  </Folder>
+  <Project Path="global admin pannel/global admin pannel.csproj" />
+</Solution>
