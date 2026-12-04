@@ -1,6 +1,7 @@
 using OliveBranchBakes.Branches.Daphne.Forms;
 using OliveBranchBakes.Branches.Daphne.Services;
 
+
 namespace OliveBranchBakes.Branches.Daphne
 {
     public partial class Login : Form
@@ -8,6 +9,7 @@ namespace OliveBranchBakes.Branches.Daphne
         public Login()
         {
             InitializeComponent();
+            this.FormClosing += Login_FormClosing;
         }
 
         private void btnHome_Click(object sender, EventArgs e)
@@ -40,6 +42,22 @@ namespace OliveBranchBakes.Branches.Daphne
         {
             label3.Text = "help";
             label3.Text = "This is a Placeholder Logo";
+        }
+
+        private void btnGLB_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void Login_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (e.CloseReason == CloseReason.UserClosing)
+            {
+                var result = MessageBox.Show("Return to the home screen?", "Confirm",
+                                             MessageBoxButtons.YesNo);
+                if (result == DialogResult.No)
+                    e.Cancel = true;   // keeps Form2 open
+            }
         }
         // login heads to menu, option to move to profile always available
 

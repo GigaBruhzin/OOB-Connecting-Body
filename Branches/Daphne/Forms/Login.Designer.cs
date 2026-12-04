@@ -38,6 +38,7 @@
             btnOrder = new Button();
             btnHome = new PictureBox();
             label3 = new Label();
+            btnGLB = new Button();
             ((System.ComponentModel.ISupportInitialize)btnHome).BeginInit();
             SuspendLayout();
             // 
@@ -46,7 +47,7 @@
             btnAdmin.BackColor = Color.OliveDrab;
             btnAdmin.FlatAppearance.BorderSize = 0;
             btnAdmin.ForeColor = Color.LightGoldenrodYellow;
-            btnAdmin.Location = new Point(145, 276);
+            btnAdmin.Location = new Point(48, 276);
             btnAdmin.Name = "btnAdmin";
             btnAdmin.Size = new Size(181, 56);
             btnAdmin.TabIndex = 0;
@@ -90,7 +91,7 @@
             // 
             btnLogin.BackColor = Color.PaleGoldenrod;
             btnLogin.ForeColor = SystemColors.ControlText;
-            btnLogin.Location = new Point(145, 338);
+            btnLogin.Location = new Point(252, 276);
             btnLogin.Name = "btnLogin";
             btnLogin.Size = new Size(181, 56);
             btnLogin.TabIndex = 5;
@@ -100,7 +101,7 @@
             // 
             // btnOrder
             // 
-            btnOrder.Location = new Point(145, 400);
+            btnOrder.Location = new Point(252, 347);
             btnOrder.Name = "btnOrder";
             btnOrder.Size = new Size(181, 56);
             btnOrder.TabIndex = 6;
@@ -127,12 +128,23 @@
             label3.TabIndex = 8;
             label3.Text = "placeholder logo";
             // 
+            // btnGLB
+            // 
+            btnGLB.Location = new Point(48, 347);
+            btnGLB.Name = "btnGLB";
+            btnGLB.Size = new Size(181, 56);
+            btnGLB.TabIndex = 9;
+            btnGLB.Text = "Return to Global Pannel";
+            btnGLB.UseVisualStyleBackColor = true;
+            btnGLB.Click += btnGLB_Click;
+            // 
             // Login
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(228, 221, 203);
             ClientSize = new Size(479, 481);
+            Controls.Add(btnGLB);
             Controls.Add(label3);
             Controls.Add(btnHome);
             Controls.Add(btnOrder);
@@ -161,5 +173,6 @@
         private Button btnOrder;
         private PictureBox btnHome;
         private Label label3;
+        private Button btnGLB;
     }
 }
