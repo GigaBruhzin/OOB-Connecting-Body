@@ -132,7 +132,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(228, 221, 203);
-            ClientSize = new Size(490, 481);
+            ClientSize = new Size(479, 481);
             Controls.Add(label3);
             Controls.Add(btnHome);
             Controls.Add(btnOrder);
