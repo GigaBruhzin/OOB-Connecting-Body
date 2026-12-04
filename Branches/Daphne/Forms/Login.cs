@@ -1,4 +1,4 @@
-using OliveBranchBakes.Branches.Daphne.Forms;
+ using OliveBranchBakes.Branches.Daphne.Forms;
 using OliveBranchBakes.Branches.Daphne.Services;
 
 
@@ -21,9 +21,20 @@ namespace OliveBranchBakes.Branches.Daphne
 
         private void btnAdmin_Click(object sender, EventArgs e)
         {
-            AdminConsole Admin = new AdminConsole();
-            Admin.Show();
-            this.Hide();
+            if (txtLogin.Text == "MBLAdmin") 
+            {
+                if (txtPass.Text == "Laissez")
+                {
+                    AdminConsole Admin = new AdminConsole();
+                    Admin.Show();
+                    this.Hide();
+                }
+                else
+                {
+                    MessageBox.Show("Incorrect Login");
+                }
+            }
+            
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -53,11 +64,9 @@ namespace OliveBranchBakes.Branches.Daphne
         {
             if (e.CloseReason == CloseReason.UserClosing)
             {
-                var result = MessageBox.Show("Return to the home screen?", "Confirm",
-                                             MessageBoxButtons.YesNo);
+                var result = MessageBox.Show("Return to the home screen?", "Confirm", MessageBoxButtons.YesNo);
                 if (result == DialogResult.No)
-                    e.Cancel = true;   // keeps Form2 open
-            }
+                    e.Cancel = true;   
         }
         // login heads to menu, option to move to profile always available
 

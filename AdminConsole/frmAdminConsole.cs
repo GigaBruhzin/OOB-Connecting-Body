@@ -24,6 +24,12 @@ namespace OliveBranchBakes
             Hide();
         }
 
+        private void OpenAdmin(Form form)
+        {
+            form.Show();
+            Hide();
+        }
+
         // When no branch window is visible any more (the user clicked Back to Console,
         // closed the branch, or the branch hid its last form), show the console again.
         private void ReturnToConsoleWhenBranchIsDone(object? sender, EventArgs e)
@@ -59,9 +65,7 @@ namespace OliveBranchBakes
 
         private void btnLogOut_Click(object sender, EventArgs e)
         {
-            // Phase 2: return to frmLogin (the admin login).
-            MessageBox.Show("Log Out will return to the admin login in Phase 2.",
-                "Short, Sweet & Simple", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            
         }
 
         private void btnExit_Click(object sender, EventArgs e)

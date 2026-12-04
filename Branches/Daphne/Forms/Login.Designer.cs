@@ -68,6 +68,7 @@
             txtPass.Name = "txtPass";
             txtPass.Size = new Size(181, 23);
             txtPass.TabIndex = 2;
+            txtPass.UseSystemPasswordChar = true;
             // 
             // label1
             // 
