@@ -21,6 +21,7 @@ namespace global_admin_pannel
             AdminLoginForm RNBWCity = new AdminLoginForm();
             RNBWCity.Show();
             this.Hide();
+            RNBWCity.FormClosed += (s, args) => this.Show();
 
         }
 
@@ -34,6 +35,8 @@ namespace global_admin_pannel
             Login MBLBay = new Login();
             MBLBay.Show();
             this.Hide();
+
+            MBLBay.FormClosed += (s, args) => this.Show();
         }
     }
 }
