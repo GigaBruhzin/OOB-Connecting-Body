@@ -1,3 +1,5 @@
+using OliveBranchBakes.Branches.Daphne.Forms;
+
 namespace OliveBranchBakes.Branches.Daphne
 {
     /// <summary>
@@ -8,7 +10,7 @@ namespace OliveBranchBakes.Branches.Daphne
     {
         public static Form CreateStartForm()
         {
-            Login start = new Login();
+            AdminConsole start = new AdminConsole();
             start.Text = "Olive Branch Bakes – Daphne";
             return start;
         }
