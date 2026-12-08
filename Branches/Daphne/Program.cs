@@ -1,3 +1,5 @@
+using OliveBranchBakes.Branches.Daphne.Forms;
+
 namespace OliveBranchBakes.Branches.Daphne
 {
     internal static class Program
@@ -11,7 +13,7 @@ namespace OliveBranchBakes.Branches.Daphne
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Login());
+            Application.Run(new AdminConsole());
         }
     }
 }

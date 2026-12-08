@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -8,7 +8,13 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>OliveBranchBakes.Branches.RainbowCity</RootNamespace>
     <AssemblyName>RainbowCity</AssemblyName>
+    <ApplicationIcon>Assets\RainbowCity.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\RainbowCity.ico" />
+    <EmbeddedResource Include="Assets\RainbowCity.ico" LogicalName="RainbowCity.BranchIcon.ico" />
+  </ItemGroup>
 
   <ItemGroup>
     <None Update="Assets\olive-branch-logo.png">

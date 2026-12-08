@@ -13,7 +13,7 @@ namespace OliveBranchBakes.Branches.Daphne
         }
 
         private void btnHome_Click(object sender, EventArgs e)
-        {
+        { 
             Login HomePage = new Login();
             HomePage.Show();
             this.Hide();
@@ -21,20 +21,8 @@ namespace OliveBranchBakes.Branches.Daphne
 
         private void btnAdmin_Click(object sender, EventArgs e)
         {
-            if (txtLogin.Text == "MBLAdmin") 
-            {
-                if (txtPass.Text == "Laissez")
-                {
-                    AdminConsole Admin = new AdminConsole();
-                    Admin.Show();
-                    this.Hide();
-                }
-                else
-                {
-                    MessageBox.Show("Incorrect Login");
-                }
-            }
-            
+            MessageBox.Show(":DDDDDDD");
+
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -66,17 +54,18 @@ namespace OliveBranchBakes.Branches.Daphne
             {
                 var result = MessageBox.Show("Return to the home screen?", "Confirm", MessageBoxButtons.YesNo);
                 if (result == DialogResult.No)
-                    e.Cancel = true;   
+                    e.Cancel = true;
+            }
+            // login heads to menu, option to move to profile always available
+
+
+
+
+
+
         }
-        // login heads to menu, option to move to profile always available
-
-
-
 
 
 
     }
-
-
-
 }

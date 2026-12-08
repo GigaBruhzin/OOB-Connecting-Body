@@ -1,10 +1,16 @@
-namespace OliveBranchBakes.Branches.RainbowCity.Forms
+﻿namespace OliveBranchBakes.Branches.RainbowCity.Forms
 {
     public partial class WelcomeForm : Form
     {
         public WelcomeForm()
         {
             InitializeComponent();
+
+            Icon branchIcon = BranchIcon.Load();
+            if (branchIcon != null)
+            {
+                this.Icon = branchIcon;
+            }
         }
 
         // Called when the team admin console opens this branch: the title bar shows the
