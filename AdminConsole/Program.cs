@@ -12,8 +12,7 @@ namespace OliveBranchBakes
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
 
-            // Phase 1 starts at the admin console. Phase 2 changes this to the admin login (frmLogin).
-            Application.Run(new frmAdminConsole());
+            Application.Run(new frmAdminLogin());
         }
     }
 }

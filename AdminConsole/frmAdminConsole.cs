@@ -1,6 +1,4 @@
-using OliveBranchBakes.Branches.RainbowCity;   // Rainbow City branch
-using OliveBranchBakes.Branches.Daphne;          // Daphne branch
-using OliveBranchBakes.Branches.AlexanderCity;   // Alexander City branch (Ruthie Smith)
+﻿using OliveBranchBakes.Security;
 
 namespace OliveBranchBakes
 {
@@ -14,21 +12,26 @@ namespace OliveBranchBakes
         public frmAdminConsole()
         {
             InitializeComponent();
+            AppIcon.ApplyTo(this);
             Application.Idle += ReturnToConsoleWhenBranchIsDone;
         }
 
+        public bool LoggedOut { get; private set; }
+
         // Opens a branch form and hides the console while the branch is in use.
-        private void OpenBranch(Form branchForm)
+        private void OpenBranch(BranchAccount branch)
         {
+            using (frmBranchLogin branchLogin = new frmBranchLogin(branch))
+            {
+                if (branchLogin.ShowDialog(this) != DialogResult.OK)
+                    return;
+            }
+
+            Form branchForm = branch.CreateStartForm();
             branchForm.Show();
             Hide();
         }
 
-        private void OpenAdmin(Form form)
-        {
-            form.Show();
-            Hide();
-        }
 
         // When no branch window is visible any more (the user clicked Back to Console,
         // closed the branch, or the branch hid its last form), show the console again.
@@ -50,22 +53,24 @@ namespace OliveBranchBakes
 
         private void btnDaphne_Click(object sender, EventArgs e)
         {
-            OpenBranch(DaphneBranch.CreateStartForm());
+            OpenBranch(LoginDirectory.Daphne);
         }
 
         private void btnRainbowCity_Click(object sender, EventArgs e)
         {
-            OpenBranch(RainbowCityBranch.CreateStartForm());
+            OpenBranch(LoginDirectory.RainbowCity);
         }
 
         private void btnAlexanderCity_Click(object sender, EventArgs e)
         {
-            OpenBranch(AlexanderCityBranch.CreateStartForm());
+            OpenBranch(LoginDirectory.AlexanderCity);
         }
 
         private void btnLogOut_Click(object sender, EventArgs e)
         {
-            
+            frmAdminLogin Admin = new frmAdminLogin();
+            Admin.Show();
+            this.Hide();
         }
 
         private void btnExit_Click(object sender, EventArgs e)

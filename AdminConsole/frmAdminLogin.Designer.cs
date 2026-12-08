@@ -57,6 +57,7 @@
             btnLogin.TabIndex = 2;
             btnLogin.Text = "Log In";
             btnLogin.UseVisualStyleBackColor = true;
+            btnLogin.Click += this.btnLogin_Click;
             // 
             // frmAdminLogin
             // 

@@ -14,5 +14,19 @@ namespace OliveBranchBakes
         {
             InitializeComponent();
         }
+
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            if (txtAdUser.Text == "admin1")
+            {
+                if (txtAdPass.Text == "admin1")
+                {
+                    frmAdminConsole Admin = new frmAdminConsole();
+                    Admin.Show();
+                    this.Hide();
+                }
+            }
+        }
     }
 }
