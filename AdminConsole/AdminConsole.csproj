@@ -9,12 +9,18 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <StartupObject>OliveBranchBakes.Program</StartupObject>
+    <ApplicationIcon>Assets\OliveBranchBakes.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\Branches\RainbowCity\RainbowCity.csproj" />
     <ProjectReference Include="..\Branches\Daphne\Daphne.csproj" />
     <ProjectReference Include="..\Branches\AlexanderCity\AlexanderCity.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\OliveBranchBakes.ico" />
+    <EmbeddedResource Include="Assets\OliveBranchBakes.ico" LogicalName="OliveBranchBakes.AppIcon.ico" />
   </ItemGroup>
 
   <ItemGroup>

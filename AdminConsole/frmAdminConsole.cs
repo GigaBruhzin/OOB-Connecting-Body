@@ -1,6 +1,4 @@
-using OliveBranchBakes.Branches.RainbowCity;   // Rainbow City branch
-using OliveBranchBakes.Branches.Daphne;          // Daphne branch
-using OliveBranchBakes.Branches.AlexanderCity;   // Alexander City branch (Ruthie Smith)
+﻿using OliveBranchBakes.Security;
 
 namespace OliveBranchBakes
 {
@@ -14,12 +12,22 @@ namespace OliveBranchBakes
         public frmAdminConsole()
         {
             InitializeComponent();
+            AppIcon.ApplyTo(this);
             Application.Idle += ReturnToConsoleWhenBranchIsDone;
         }
 
+        public bool LoggedOut { get; private set; }
+
         // Opens a branch form and hides the console while the branch is in use.
-        private void OpenBranch(Form branchForm)
+        private void OpenBranch(BranchAccount branch)
         {
+            using (frmBranchLogin branchLogin = new frmBranchLogin(branch))
+            {
+                if (branchLogin.ShowDialog(this) != DialogResult.OK)
+                    return;
+            }
+
+            Form branchForm = branch.CreateStartForm();
             branchForm.Show();
             Hide();
         }
@@ -44,24 +52,23 @@ namespace OliveBranchBakes
 
         private void btnDaphne_Click(object sender, EventArgs e)
         {
-            OpenBranch(DaphneBranch.CreateStartForm());
+            OpenBranch(LoginDirectory.Daphne);
         }
 
         private void btnRainbowCity_Click(object sender, EventArgs e)
         {
-            OpenBranch(RainbowCityBranch.CreateStartForm());
+            OpenBranch(LoginDirectory.RainbowCity);
         }
 
         private void btnAlexanderCity_Click(object sender, EventArgs e)
         {
-            OpenBranch(AlexanderCityBranch.CreateStartForm());
+            OpenBranch(LoginDirectory.AlexanderCity);
         }
 
         private void btnLogOut_Click(object sender, EventArgs e)
         {
-            // Phase 2: return to frmLogin (the admin login).
-            MessageBox.Show("Log Out will return to the admin login in Phase 2.",
-                "Short, Sweet & Simple", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            LoggedOut = true;
+            Close();
         }
 
         private void btnExit_Click(object sender, EventArgs e)
