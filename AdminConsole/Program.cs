@@ -12,7 +12,7 @@ namespace OliveBranchBakes
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
 
-            Application.Run(new frmAdminLogin());
+            Application.Run(new frmLogin());
         }
     }
 }
